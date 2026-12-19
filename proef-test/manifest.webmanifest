@@ -1,0 +1,24 @@
+{
+  "name": "De Coaches Wissel App (test)",
+  "short_name": "Coaches Test",
+  "id": "/proef-test/",
+  "start_url": "/proef-test/",
+  "scope": "/proef-test/",
+  "display": "standalone",
+  "background_color": "#fff",
+  "theme_color": "#EE6B16",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
